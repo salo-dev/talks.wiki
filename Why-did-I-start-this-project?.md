@@ -16,7 +16,7 @@ Anyone! Open source projects are about building community through contributions 
 
 ## Why open source project?
 
-Open source is a major trend in software development - in fact large part of the software that is used to develop software, is open source. That said, not too many people are familiar with how open source projects work. Running the community as an open source project gives opportunity to learn by doing what it all means. 
+Open source is a major trend in software development - in fact large part of the software that is used to develop software, is open source. That said, not too many people are familiar with how open source projects work. Running the community as an open source project gives an opportunity to learn by doing what it all means. 
 
 ## Why GitHub?
 
