@@ -4,7 +4,7 @@ Software is eating the world [1]. Some call it digitalisation. Software is criti
 
 On the other hand, the way software is being made changes *every day*. It requires constant learning to stay on top of the change. I belive a local developer community can inspire people in learning new skills, find ways to coping with the constant change and by doing that, have a impact to the local businesses and well being of the Salo community. 
 
-[1]: [Why Software Is Eating The World](http://www.wsj.com/articles/SB10001424053111903480904576512250915629460)http://www.wsj.com/articles/SB10001424053111903480904576512250915629460
+[1]: [Why Software Is Eating The World](http://www.wsj.com/articles/SB10001424053111903480904576512250915629460)
 
 ## Why open source project?
 
