@@ -10,6 +10,10 @@ On the other hand, the way software is being made changes *every day*. It requir
 
 Initial plan is to organise set of talks around software development, but I wouldn't be too surprised if we find ourselves doing some development too. For example code contributed as part of a talk, or software written to assist running the project, such as a website for the community.
 
+## Who can join and how?
+
+Anyone! Open source projects are about building community through contributions and everyone is welcomed to contribute. We're currently using Issues (see #1) for discussions and tasks that need to be done. 
+
 ## Why open source project?
 
 Open source is a major trend in software development - in fact large part of the software that is used to develop software, is open source. That said, not too many people are familiar with how open source projects work. Running the community as an open source project gives opportunity to learn by doing what it all means. 
