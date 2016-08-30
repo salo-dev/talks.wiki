@@ -2,7 +2,7 @@
 
 Software is eating the world [1]. Some call it digitalisation. Software is critical part of many products and services we consume and to ship competitive products and services, one must master art of software development. 
 
-On the other hand, the way software is being made changes *every day*. It requires constant learning to stay on top of the change. I belive a local developer community can inspire people in learning new skills, find ways to coping with the constant change and by doing that, have a impact to the local businesses and well being of the Salo community. 
+On the other hand, the way software is being made changes *every day*. It requires constant learning to stay on top of the change. I believe a local developer community can inspire people in learning new skills, find ways to coping with the constant change and by doing that, have an impact to the local businesses and well being of the Salo community. 
 
 [1]: [Why Software Is Eating The World](http://www.wsj.com/articles/SB10001424053111903480904576512250915629460)
 
