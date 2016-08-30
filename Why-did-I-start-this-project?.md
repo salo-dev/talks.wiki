@@ -8,7 +8,7 @@ On the other hand, the way software is being made changes *every day*. It requir
 
 ## What will this project do?
 
-Initial plan is to organise set of talks around software development, but I wouldn't be too surprised if we find ourselves later doing some development too. For example projects contributed as part of a talk, or software written to assist running the project, such as a website for the community.
+Initial plan is to organise set of talks around software development, but I wouldn't be too surprised if we find ourselves doing some development too. For example code contributed as part of a talk, or software written to assist running the project, such as a website for the community.
 
 ## Why open source project?
 
