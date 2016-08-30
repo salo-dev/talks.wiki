@@ -12,7 +12,7 @@ Initial plan is to organise set of talks around software development, but I woul
 
 ## Who can join and how?
 
-Anyone! Open source projects are about building community through contributions and everyone is welcomed to contribute. We're currently using Issues ([Issue #1](https://github.com/salo-dev/talks/issues/1)) for discussions and tasks that need to be done. 
+Anyone! Open source projects are about building community through contributions and everyone is welcome to contribute. We're currently using Issues ([Issue #1](https://github.com/salo-dev/talks/issues/1)) for discussions and tasks that need to be done. 
 
 ## Why open source project?
 
